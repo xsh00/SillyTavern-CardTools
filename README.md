@@ -1,3 +1,5 @@
+
+
 # SillyTavern 角色卡转换工具
 
 这是一个基于Streamlit的工具，用于在SillyTavern的PNG角色卡和JSON文件之间进行转换。
@@ -7,6 +9,7 @@
 - **PNG转JSON**：从SillyTavern格式的PNG角色卡中提取JSON数据
 - **JSON转PNG**：将JSON数据嵌入PNG图像，创建SillyTavern格式的角色卡
 - **替换角色卡图片**：保留角色数据的同时替换角色卡的图像
+- **编辑角色卡**：修改JSON数据、查找替换文本、清空creator相关信息
 
 ## 安装与使用
 
@@ -49,4 +52,4 @@ SillyTavern的角色卡使用PNG的tEXt数据块来存储角色信息：
 
 - 确保JSON数据符合SillyTavern的角色卡格式要求
 - 上传的图片将被转换为PNG格式
-- 处理大图像时可能需要一些时间 
+- 处理大图像时可能需要一些时间
